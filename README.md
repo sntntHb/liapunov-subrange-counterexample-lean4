@@ -1,5 +1,7 @@
 # Negative Resolution of Problem 2.23 (`FORM-21205`): Non-Convex Subrange Closure of a Liapunov Vector Measure
 
+[![unsolved-science PR #4894](https://img.shields.io/badge/unsolved--science-PR%20%234894-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4894)
+
 This repository contains a complete, machine-verified disproof of **Problem 2.23** (p. 1043) from:
 
 > M. A. Sofi, *"On some open problems involving range of vector measures"*, *Filomat* **26**:5 (2012), 1037–1044. DOI: `10.2298/FIL1205037S` (Diamond Open Access).

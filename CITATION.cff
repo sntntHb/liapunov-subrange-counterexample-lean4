@@ -8,3 +8,11 @@ repository-code: "https://github.com/sntntHb/liapunov-subrange-counterexample-le
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-11"
+doi: "10.5281/zenodo.25075943"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25075943"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25075942"
+    description: "Zenodo concept DOI (all versions)"

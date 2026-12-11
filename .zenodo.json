@@ -1,0 +1,16 @@
+{
+  "title": "Negative Resolution of Problem 2.23 (FORM-21205): Non-Convex Subrange Closure of a Liapunov Vector Measure",
+  "description": "Pure Lean 4 (Init-only) disproof of Problem 2.23 of M. A. Sofi (Filomat 2012, FORM-21205): explicit Liapunov vector measure in c_0(N) whose subrange R_mu^p has non-convex closure",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
